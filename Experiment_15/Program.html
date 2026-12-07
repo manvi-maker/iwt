@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily News Portal</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:Arial;background:#eef4ff;margin:0;color:#333}
+.container{width:90%;margin:18px auto}
+header,footer{background:#dce8ff;text-align:center;padding:18px;border-radius:10px}
+header h2{color:#526fa8;margin:0}
+nav{background:#eadff5;text-align:center;padding:13px;margin-top:8px}
+nav a{color:#79549c;text-decoration:none;margin:12px;font-weight:bold}
+.news{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.card,.extra{background:white;border:1px solid #d3b8ed;border-radius:10px;padding:14px}
+.card{min-height:140px}
+h3{color:#8862a8;margin-top:5px}
+p{font-size:13px;line-height:1.5}
+.tag{background:#e1f1df;padding:8px;border-radius:5px;font-size:12px}
+.extra{margin-top:10px;flex:1}
+footer{margin-top:10px;padding:12px}
+@media(max-width:600px){.news{grid-template-columns:1fr}nav a{margin:5px}}
+@page{size:A4 portrait;margin:8mm}
+@media print{
+html,body{margin:0;background:white}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.container{width:100%;margin:0;min-height:278mm;display:flex;flex-direction:column}
+header{padding:18px}
+nav{padding:10px}
+.news{grid-template-columns:1fr 1fr;gap:10px}
+.card{min-height:145px;padding:12px}
+.extra{padding:12px;margin-top:8px}
+footer{padding:10px;margin-top:8px}
+p{font-size:12px;line-height:1.4}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h2>DAILY NEWS PORTAL</h2>
+<p>Your Daily Source of Information</p>
+</header>
+<nav>
+<a href="#">Home</a><a href="#">National</a><a href="#">Sports</a><a href="#">Technology</a>
+</nav>
+<div class="news">
+<div class="card"><h3>National News</h3>
+<p>Latest updates about important events, government decisions and developments across the country.</p>
+<div class="tag">Category: India</div>
+<p>Stay informed about national happenings.</p></div>
+<div class="card"><h3>Sports News</h3>
+<p>Get updates about cricket, football, tournaments and achievements of Indian athletes.</p>
+<div class="tag">Category: Sports</div>
+<p>Follow your favourite teams and players.</p></div>
+<div class="card"><h3>Technology News</h3>
+<p>Discover new technologies, artificial intelligence, gadgets and digital innovations.</p>
+<div class="tag">Category: Technology</div>
+<p>Explore the latest developments in technology.</p></div>
+<div class="card"><h3>Education News</h3>
+<p>Read about examinations, admissions, universities and educational opportunities.</p>
+<div class="tag">Category: Education</div>
+<p>Stay updated with academic developments.</p></div>
+</div>
+<div class="extra"><h3>Latest Headlines</h3>
+<p>• Important national developments and current affairs.</p>
+<p>• Indian teams prepare for upcoming sports tournaments.</p>
+<p>• New technologies are changing everyday life.</p>
+<p>• Universities announce new courses and admissions.</p></div>
+<div class="extra"><h3>Trending Topics</h3>
+<p>Technology | Cricket | Education | Science | Current Affairs</p>
+<p>Explore the topics people are discussing around the world.</p></div>
+<footer><h3>Daily News Portal</h3>
+<p>Information | Knowledge | Awareness</p>
+<p>Created for learning and educational purposes.</p>
+<p>© 2026 Daily News Portal</p></footer>
+</div>
+</body>
+</html>

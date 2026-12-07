@@ -1,0 +1,48 @@
+Client–Server Architecture
+Definition
+Client–server architecture is a model of computing in which tasks are divided between two roles:
+Client: the program or device that requests a service or data. Examples: Chrome, Firefox, a mobile app.
+Server: a powerful computer or program that listens for requests, processes them, and sends back a response. Examples: a web server like Apache, Nginx, or a Node.js application.
+A helpful real-life analogy is a restaurant. The customer (client) places an order with the waiter, the kitchen (server) prepares the food, and the waiter brings back the dish (response). The customer never enters the kitchen; they only interact through a defined process (the menu and the waiter), just as a browser only interacts with a server through a defined protocol (HTTP).
+3.2 Basic Working
++-----------+      1. HTTP Request       +-----------+
+|  CLIENT   |  ------------------------> |  SERVER   |
+| (Browser) |                            | (Web app) |
+|           |  <------------------------ |           |
++-----------+      2. HTTP Response      +-----------+
+|
++-----------+
+| Database  |
++-----------+
+The steps are:
+The user types a URL (for example, https://example.com) in the browser.
+The browser finds the server's IP address using DNS (Domain Name System).
+The browser opens a connection to the server (using TCP, and TLS if the site uses HTTPS).
+The browser sends an HTTP request.
+The server processes the request, may fetch data from a database, and sends an HTTP response.
+The browser reads the response and displays the page (HTML, CSS, images, JavaScript).
+Characteristics
+The client starts the communication; the server waits for requests.
+One server can serve many clients at the same time.
+The server usually holds the central data and business logic, so data stays consistent and secure.
+Clients and servers can be on different machines, in different cities or countries.
+HTTP: The Language of the Web
+HTTP is a request–response protocol that works on top of TCP/IP. It is also stateless, meaning the server does not remember previous requests by itself (cookies and sessions are used to add memory).
+Structure of an HTTP Request
+A request has three parts:
+Request line: method, path, and HTTP version, e.g. GET /index.html HTTP/1.1
+Headers: extra information such as Host, User-Agent, Accept, Cookie
+Body (optional): data sent to the server, mainly in POST requests (e.g. form data)
+Common HTTP methods:
+Structure of an HTTP Response
+Status line: version, status code, and message, e.g. HTTP/1.1 200 OK
+Headers: such as Content-Type, Content-Length, Server, Set-Cookie
+Body: the actual content (HTML, JSON, image, etc.)
+Browser Developer Tools
+Developer Tools (DevTools) are built-in tools that let us inspect and debug a web page. Key panels:
+Elements: shows the HTML and CSS of the page.
+Console: shows messages and JavaScript errors.
+Network: records every request the browser sends and every response it receives. This is the panel we use in this experiment.
+Application: shows cookies, local storage, and cached data.
+How to open DevTools: press F12 or Ctrl + Shift + I (Windows/Linux) or Cmd + Option + I (Mac). You can also right-click on a page and choose Inspect.
+Browser Developer Tools allow users to observe communication between a browser and a web server. The Network tab displays HTTP requests sent by the browser and responses received from the server, including methods, headers, status codes, and responses data. This helps developers analyze and debug web applications.

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Manvi - Profile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+background: #eaf4ff; font-family: Arial; margin: 0; color: #444;
+}
+header {
+background: #d9e8ff; text-align: center; padding: 20px;
+border: 2px solid #b8cfff; border-radius: 12px; margin: 15px;
+position: sticky; top: 0;
+}
+.container {
+display: flex; justify-content: center; flex-wrap: wrap;
+gap: 20px; padding: 15px; margin: 10px;
+}
+.box {
+background: #fffafc; width: 42%; padding: 20px; margin: 5px;
+border: 2px solid #e5cde9; border-radius: 12px;
+box-sizing: border-box;
+}
+h2 { color: #8064a2; border-bottom: 2px solid #ead8f4; padding: 8px; }
+span { display: inline-block; background: #fff1cf; padding: 5px; }
+footer {
+background: #e4ddff; text-align: center; padding: 18px;
+margin: 10px; border-radius: 10px;
+}
+button {
+position: fixed; bottom: 10px; right: 10px;
+background: #c8e6c9; padding: 10px; border: 1px solid #a5d6a7;
+border-radius: 8px;
+}
+@media(max-width:600px) { .box { width: 100%; } }
+@media print {
+@page { size: A4 portrait; margin: 8mm; }
+html, body { height: 100%; margin: 0; }
+body { background: #eaf4ff; font-size: 14px; }
+body { min-height: 281mm; display: flex; flex-direction: column; }
+header { position: static; margin: 5px; padding: 22px; }
+.container { flex: 1; gap: 15px; padding: 10px; margin: 5px; align-content: stretch; }
+.box { width: 47%; flex: 1 1 40%; padding: 22px; margin: 5px; }
+footer { margin: 5px; padding: 20px; }
+button { display: none; }
+* { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>My Student Profile</h1>
+<p>Learn | Grow | Achieve</p>
+</header>
+<div class="container">
+<div class="box">
+<h2>About Me</h2>
+<p><b>Name:</b> Manvi</p>
+<p><b>Course:</b> Computer Science Engineering</p>
+<p><b>Branch:</b> CSE Core</p>
+<p><b>University:</b> Chitkara University</p>
+<p>I am a student interested in technology, programming and web development.</p>
+</div>
+<div class="box">
+<h2>My Skills</h2>
+<p>C Programming</p>
+<p>HTML & CSS</p>
+<p>Problem Solving</p>
+<p>Computer Fundamentals</p>
+<p>I enjoy learning technical skills and creating websites.</p>
+</div>
+<div class="box">
+<h2>My Goals</h2>
+<p>Learn programming languages.</p>
+<p>Create useful projects.</p>
+<p>Improve my technical knowledge.</p>
+<p>Become a skilled computer science engineer.</p>
+</div>
+<div class="box">
+<h2>My Interests</h2>
+<p>Technology and Computers</p>
+<p>Web Designing</p>
+<p>Programming</p>
+<p>Exploring new ideas and learning new things.</p>
+</div>
+</div>
+<footer>
+<p>Created by Manvi</p>
+<p>Thank you for visiting my webpage!</p>
+</footer>
+<button onclick="alert('Thank you for visiting!')">Click Me</button>
+</body>
+</html>

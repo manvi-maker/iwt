@@ -1,0 +1,91 @@
+<html>
+<head>
+<title>Product Cards</title>
+<style>
+* { box-sizing: border-box; }
+body { background:#edf4ff; font-family:Arial; margin:15px; color:#555; }
+h1 { text-align:center; color:#8064a2; padding:10px; }
+.container { display:grid; grid-template-columns:repeat(2,280px); justify-content:center; gap:18px; }
+.card { background:#fffafc; height:350px; padding:14px; border:2px solid #d8c9f0; border-radius:12px; text-align:center; display:flex; flex-direction:column; }
+.card h2 { background:#e8ddf7; color:#70558e; padding:10px; margin:0 0 10px; }
+.card p { line-height:1.4; margin:8px 0; }
+.info { background:#eef5ff; padding:10px; border-radius:8px; flex:1; }
+.price { background:#e3f3e7; padding:10px; font-weight:bold; border-radius:8px; margin-top:10px; }
+button { background:#d9e8ff; border:1px solid #abc8ef; padding:9px; border-radius:7px; margin-top:8px; }
+footer { background:#e8ddf7; text-align:center; padding:12px; margin-top:15px; border-radius:10px; }
+@media(max-width:620px) { .container { grid-template-columns:1fr; } }
+@media print {
+@page { size:A4 portrait; margin:8mm; }
+html,body { margin:0; height:100%; }
+body { min-height:281mm; display:flex; flex-direction:column; background:#edf4ff; }
+h1 { margin:5px; padding:12px; }
+.container { flex:1; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:12px; padding:8px; }
+.card { width:100%; height:auto; min-height:0; padding:12px; }
+.card p { font-size:13px; }
+.info { display:flex; flex-direction:column; justify-content:space-evenly; }
+.price { margin-top:8px; }
+button { margin-top:8px; }
+footer { margin-top:8px; }
+* { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+}
+</style>
+</head>
+<body>
+<h1>Our Products & Services</h1>
+<div class="container">
+<div class="card">
+<h2>Laptop</h2>
+<p>A perfect laptop for students and professionals.</p>
+<div class="info">
+<p><b>Features</b></p>
+<p>Fast Processor and Large Storage</p>
+<p>HD Display and Long Battery Life</p>
+<p>Suitable for Coding and Study</p>
+<p>Reliable Performance for Daily Work</p>
+</div>
+<p class="price">Price: Rs. 55,000</p>
+<button>Explore Product</button>
+</div>
+<div class="card">
+<h2>Web Design</h2>
+<p>Creative website designing for businesses.</p>
+<div class="info">
+<p><b>Our Services</b></p>
+<p>Modern Layout and Custom Design</p>
+<p>Mobile Friendly Websites</p>
+<p>Easy Navigation and Attractive Fonts</p>
+<p>Creative Colours and Styling</p>
+</div>
+<p class="price">Price: Rs. 5,000</p>
+<button>Explore Service</button>
+</div>
+<div class="card">
+<h2>Headphones</h2>
+<p>Enjoy music and online classes with comfort.</p>
+<div class="info">
+<p><b>Features</b></p>
+<p>Clear Sound and Lightweight</p>
+<p>Comfortable Fit and Easy Controls</p>
+<p>Suitable for Daily Use</p>
+<p>Ideal for Music and Online Meetings</p>
+</div>
+<p class="price">Price: Rs. 2,500</p>
+<button>Explore Product</button>
+</div>
+<div class="card">
+<h2>Tech Support</h2>
+<p>Helpful technical support for everyday needs.</p>
+<div class="info">
+<p><b>Our Services</b></p>
+<p>Computer Troubleshooting</p>
+<p>Software Installation Support</p>
+<p>Basic System Maintenance</p>
+<p>Technical Guidance for Students</p>
+</div>
+<p class="price">Price: Rs. 1,000</p>
+<button>Explore Service</button>
+</div>
+</div>
+<footer><b>Our Products, Your Better Experience!</b><p>Quality | Creativity | Customer Satisfaction</p></footer>
+</body>
+</html>
