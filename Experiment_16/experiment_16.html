@@ -1,0 +1,70 @@
+-
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+
+
+
+<title>Pseudo-classes and Pseudo-elements</title>
+<style>
+body { font-family: Arial; font-size: 19px; background-color: #eaf5f2; margin: 0; min-
+height: 100vh; display: flex; flex-direction: column; }
+header { background-color: #285b4b; color: white; text-align: center; padding: 30px; }
+h1::before { content: "★ "; color: orange; }
+h1::after { content: " ★"; color: orange; }
+main { padding: 25px 50px; flex: 1; }
+h2 { color: #285b4b; }
+a { color: #285b4b; margin-right: 20px; }
+a:hover { color: red; text-decoration: none; }
+a:visited { color: purple; }
+ul { list-style: none; padding: 0; }
+li { padding: 9px 14px; border: 1px solid #285b4b; }
+li:first-child { background-color: #c9e5dc; font-weight: bold; }
+li:last-child { color: green; }
+li:nth-child(even) { background-color: #f5eee1; }
+li:hover { background-color: yellow; }
+.fee::before { content: "Fee: ₹ "; font-weight: bold; }
+.new::after { content: " NEW"; color: white; background: red; font-size: 14px; padding:
+3px 7px; }
+label.req::after { content: " *"; color: red; }
+input { display: block; width: 95%; padding: 12px; margin: 8px 0 18px; font-size: 18px;
+border: 1px solid gray; }
+
+input:focus { background-color: lightyellow; border: 3px solid green; outline: none; }
+button { padding: 12px 30px; font-size: 18px; background-color: #39775f; color: white;
+border: none; }
+button:hover { background-color: #285b4b; }
+button:active { background-color: orange; }
+footer { background-color: #285b4b; color: white; text-align: center; padding: 20px; }
+footer::before { content: "© 2026 "; }
+</style>
+</head>
+<body>
+<header><h1>Chitkara University Courses</h1><p>Pseudo-classes and pseudo-elements
+demo</p></header>
+<main>
+
+
+
+
+ <p>Useful links: <a href="https://www.chitkara.edu.in">University</a> <a
+href="#">Admissions</a> <a href="#">Placements</a></p>
+ <h2>Courses Offered</h2>
+ <ul>
+  <li>B.E. Computer Science</li>
+  <li class="new">B.E. Mechanical</li>
+  <li>B.E. Electronics</li>
+  <li class="new">B.E. Civil</li>
+  <li>B.Tech AI and ML</li>
+  <li class="new">B.Tech Data Science</li>
+  <li>B.Sc Information Technology</li>
+ </ul>
+ <p class="fee">120000 per year</p>
+ <h2>Enquiry Form</h2>
+ <label class="req">Student Name</label><input type="text" placeholder="Click here to
+see :focus">
+ <label class="req">Email</label><input type="text" placeholder="Enter your email">
+</main>
+</body>
+</html>

@@ -1,0 +1,12 @@
+EXPERIMENT 16: CSS Pseudo Classes and Elements
+
+AIM
+- Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML .
+
+Source: Introduction to Web Technologies practical file, pages 78-80.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment-16
+Aim:- Develop any webpage with pseudo-classes and pseudo-elements.
+Use pseudo-elements ::before and ::after to insert decorative or
+functional content without modifying HTML .
