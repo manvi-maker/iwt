@@ -1,0 +1,217 @@
+Incorrect Code =
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-
+scale=1.0">
+<title>Chitkara College</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e8f5f1;
+  color: black;
+}
+header {
+  background: #c8e7dd;
+  padding: 25px 29px;
+
+height: 103px;
+}
+header h1 {
+  margin: 0;
+  font-size: 40px;
+}
+nav {
+  background: #245b4c;
+  padding: 17px 20px;
+}
+nav a {
+
+
+
+
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  margin: 13px;
+}
+nav a:hover { color: #c8e7dd; }
+.container {
+  background: white;
+  border: 1px solid #245b4c;
+  width: 267px;
+  margin: 9px;
+  padding: 20px 18px;
+}
+.about h2 { font-size: 28px; }
+.about p {
+  font-size: 20px;
+  line-height: 24px;
+}
+.cards {
+
+display: grid;
+ grid-template-columns: 97px 96px;
+ gap: 5px;
+}
+.card {
+  border: 1px solid #245b4c;
+  padding: 22px 17px;
+  background: white;
+}
+.card h2 {
+  font-size: 28px;
+
+}
+
+
+
+  white-space: nowrap;
+
+.card p {
+  font-size: 20px;
+  line-height: 24px;
+}
+.courses { grid-area: 1 / 1; }
+.contact { grid-area: 1 / 2; }
+.admissions { grid-area: 2 / 2; }
+.placement { grid-area: 3 / 1; }
+.library { grid-area: 3 / 2; }
+.courses { min-height: 330px; }
+.contact { min-height: 260px; }
+.admissions { min-height: 283px; }
+.placement, .library { min-height: 306px; }
+@media(max-width: 400px) {
+  header h1 { font-size: 32px; }
+  nav a { font-size: 17px; margin: 6px; }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+ <h1>Chitkara College</h1>
+</header>
+
+<nav>
+ <a href="#home">Home</a>
+ <a href="#courses">Courses</a>
+
+
+
+
+ <a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+ <section class="about">
+  <h2>About</h2>
+  <p>We offer many courses in engineering and management.</
+p>
+ </section>
+ <div class="cards">
+  <div class="card courses" id="courses">
+   <h2>Courses</h2>
+   <p>B.E. CSE, ECE, ME, Civil and AI and ML.</p>
+  </div>
+
+  <div class="card contact" id="contact">
+   <h2>Contact</h2>
+   <p>Rajpura, Punjab. Phone: 01762-000000</p>
+
+</div>
+
+  <div class="card admissions">
+   <h2>Admissions</h2>
+   <p>Applications are open for the new session.</p>
+  </div>
+
+  <div class="card placement">
+   <h2>Placements</h2>
+   <p>Top companies visit our campus every year.</p>
+  </div>
+
+
+
+
+  <div class="card library">
+   <h2>Library</h2>
+   <p>Open from 8 AM to 8 PM on all working days.</p>
+  </div>
+ </div>
+
+ <img src="college-logo.png" alt="College Logo">
+</div>
+</body>
+</html>
+
+Corrected code = <!DOCTYPE html>
+<html lang="en"> <!-- FIX 1: lang attribute and charset added -->
+<head>
+<meta charset="UTF-8">
+<title>Chitkara College</title>
+<style>
+
+body { font-family: Arial; font-size: 18px; background-color:
+#eaf5f2; margin: 0; }
+.menu { background-color: #285b4b; padding: 15px; text-align:
+center; } /* FIX 2: menu aligned to center */
+.menu a { color: white; margin: 15px; text-decoration: none; }
+.box { width: 26%; float: left; margin: 1%; padding: 15px; border:
+1px solid #285b4b; height: 225px; background-color: white; } /*
+FIX 3: hieght -> height */
+.clear { clear: both; } /* FIX 4: clears the floats so the footer stays
+below the boxes */
+#foot { background-color: #285b4b; color: white; text-align: center;
+
+
+
+
+padding: 20px; }
+</style>
+</head>
+<body>
+<h1 style="text-align: center; background-color: #c9e5dc; margin:
+0; padding: 25px;">Chitkara College</h1> <!-- FIX 5: centre ->
+center -->
+<div class="menu">
+  <a href="index.html">Home</a> <!-- FIX 6: indx.html ->
+index.html -->
+  <a href="courses.html">Courses</a>
+  <a href="contact.html">Contact</a> <!-- FIX 7: contactus.html ->
+contact.html -->
+</div>
+<div class="box"><h2>About</h2><p>We offer many courses in
+engineering and management.</p></div> <!-- FIX 8: missing </
+div> added -->
+<div class="box"><h2>Courses</h2><p>B.E. CSE, ECE, ME,
+Civil and AI and ML.</p></div>
+
+<div class="box"><h2>Contact</h2><p>Rajpura, Punjab. Phone:
+01762-000000</p></div>
+<div class="box"><h2>Admissions</h2><p>Applications are open
+for the new session.</p></div>
+<div class="box"><h2>Placements</h2><p>Top companies visit
+our campus every year.</p></div>
+<div class="box"><h2>Library</h2><p>Open from 8 AM to 8 PM
+on all working days.</p></div>
+<div class="clear"></div>
+<img src="img1.png" alt="College campus" width="500"
+style="display: block; margin: 15px auto;"> <!-- FIX 9: file name
+
+
+
+
+corrected, alt added -->
+<div id="foot">Copyright Chitkara College</div> <!-- FIX 10:
+duplicate id removed -->
+</body>
+</html>

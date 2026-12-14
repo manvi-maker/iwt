@@ -1,0 +1,12 @@
+EXPERIMENT 17: CSS Transforms Transitions and Animations
+
+AIM
+- Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Source: Introduction to Web Technologies practical file, pages 81-86.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment-17
+Aim:- Develop a website by applying CSS transforms, transitions, and
+keyframe animations to images, buttons, cards, and other interface
+elements.

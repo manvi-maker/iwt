@@ -1,0 +1,11 @@
+EXPERIMENT 18: Bootstrap Grid and Utilities
+
+AIM
+: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+
+Source: Introduction to Web Technologies practical file, pages 87-91.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment-18
+Aim -: Develop a Web Page Layout using Bootstrap Grid
+System and Utility Classes

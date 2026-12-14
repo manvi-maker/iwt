@@ -1,0 +1,13 @@
+EXPERIMENT 24: Responsive Website Mini Project
+
+AIM
+: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project
+
+Source: Introduction to Web Technologies practical file, pages 121-126.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment - 24
+
+Aim -: Develop and deploy a complete responsive website
+integrating HTML5, CSS3, Bootstrap, testing, optimization, and
+deployment techniques as a mini project

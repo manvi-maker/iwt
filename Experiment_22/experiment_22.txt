@@ -1,0 +1,21 @@
+Commands and Steps:- # Step 1: Create a new public repository on
+    github.com named college-event
+    # Step 2: Open the website folder in a terminal (index.html is
+
+
+
+
+    the main page)
+    git init
+    git add .
+    git commit -m "First commit - college event website"
+    git branch -M main
+    git remote add origin https://github.com/<username>/college-
+    event.git
+    git push -u origin main
+    # Step 3: In the repository open Settings -> Pages
+    # Step 4: Under Source select "Deploy from a branch"
+    # Step 5: Select Branch: main and Folder: / (root), then click
+    Save
+    # Step 6: Wait 1-2 minutes. The website is now live at:
+    https://<username>.github.io/college-event/

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+
+
+
+<head>
+<title>College Event Website</title>
+<meta name="viewport" content="width=device-width, initial-
+scale=1">
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial,sans-serif; background: #f2f5fa;
+color: #333; }
+nav { background: #243b64; padding: 15px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 12px; }
+nav a:hover { color: orange; }
+header { background: #dce8fa; text-align: center; padding: 25px;
+color: #243b64; }
+h2 { color: #243b64; text-align: center; }
+section { padding: 15px 5%; }
+.events { display: grid; grid-template-columns: repeat(2,1fr); gap:
+15px; }
+.card { background: white; padding: 15px; text-align: center;
+border-radius: 8px; box-shadow: 0 2px 6px #ccc; transition: .3s; }
+
+.card:hover { transform: translateY(-4px); }
+.card img { width: 100%; height: 145px; object-fit: cover; border-
+radius: 6px; }
+.card h3 { color: #243b64; }
+.card p { font-size: 14px; }
+button { background: #243b64; color: white; border: none;
+padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+button:hover { background: orange; }
+footer { background: #243b64; color: white; text-align: center;
+padding: 15px; }
+.page-two { break-before: page; page-break-before: always; }
+
+
+
+
+@media(max-width:550px) { .events { grid-template-columns:
+1fr; } nav a { margin: 5px; } }
+@media print {
+@page { size: A4 portrait; margin: 12mm; }
+body { background: white; }
+.card { break-inside: avoid; box-shadow: none; border: 1px solid
+#ccc; }
+.page-two { break-before: page; }
+}
+</style>
+</head>
+<body>
+<nav><a href="#home">Home</a><a href="#events">Events</
+a><a href="#schedule">Schedule</a><a
+href="#contact">Contact</a></nav>
+<header id="home"><h1>ABC College Events</h1><p>Explore |
+Participate | Celebrate</p><p>Making Every Moment Memorable!
+</p></header>
+<section id="events">
+
+<h2>Upcoming Events</h2>
+<div class="events">
+<div class="card"><img src="https://images.unsplash.com/
+photo-1540575467063-178a50c2df87?
+w=600&q=75&auto=format" width="600" height="145"
+alt="College conference" fetchpriority="high"><h3>Tech Fest
+2026</h3><p>Explore technology, coding and innovation.</
+p><b>Date: 15 January</b></div>
+<div class="card"><img src="https://images.unsplash.com/
+photo-1470229722913-7c0e2dbbafd3?
+w=600&q=75&auto=format" width="600" height="145" alt="Music
+
+
+
+
+festival" loading="lazy"><h3>Music Festival</h3><p>Enjoy live
+music and amazing performances.</p><b>Date: 20 January</
+b></div>
+<div class="card"><img src="https://images.unsplash.com/
+photo-1523580494863-6f3031224c94?
+w=600&q=75&auto=format" width="600" height="145"
+alt="Students at a college event" loading="lazy"><h3>College
+Fest</h3><p>Fun activities, games and competitions.</
+p><b>Date: 25 January</b></div>
+<div class="card"><img src="https://images.unsplash.com/
+photo-1517457373958-b7bdd4587205?
+w=600&q=75&auto=format" width="600" height="145"
+alt="College celebration" loading="lazy"><h3>Cultural Day</
+h3><p>Celebrate art, culture and traditions.</p><b>Date: 30
+January</b></div>
+</div>
+</section>
+<div class="page-two">
+<section id="schedule">
+
+<h2>Event Schedule</h2>
+<div class="events">
+<div class="card"><h3>10:00 AM</h3><p>Welcome and
+Registration</p></div>
+<div class="card"><h3>11:00 AM</h3><p>Opening Ceremony</
+p></div>
+<div class="card"><h3>12:00 PM</h3><p>Student Activities</
+p></div>
+<div class="card"><h3>2:00 PM</h3><p>Prize Distribution</p></
+div>
+</div>
+
+
+
+
+</section>
+<section id="contact">
+<h2>Register for Events</h2>
+<div class="card">
+<form><input type="text" placeholder="Student Name"
+required><br><br>
+<input type="email" placeholder="Email Address"
+required><br><br>
+<button type="submit">Register Now</button></form>
+</div>
+</section>
+<footer><h3>ABC COLLEGE</h3><p>Learn | Explore |
+Celebrate</p><p>Email: events@abccollege.com</p><p>© 2026
+College Events</p></footer>
+</div>
+</body>
+</html>

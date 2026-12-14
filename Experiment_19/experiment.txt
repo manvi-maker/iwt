@@ -1,0 +1,13 @@
+EXPERIMENT 19: Bootstrap Student Portal
+
+AIM
+: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Source: Introduction to Web Technologies practical file, pages 92-97.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment - 19
+
+Aim -: Build a student portal interface using Bootstrap
+Navbar, responsive navigation, forms, buttons, cards, and
+grid components.

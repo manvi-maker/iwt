@@ -1,0 +1,14 @@
+EXPERIMENT 20: Debugging and Validation
+
+AIM
+: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Source: Introduction to Web Technologies practical file, pages 98-107.
+
+ADDITIONAL NOTES FROM THE PRACTICAL FILE
+Experiment - 20
+Aim -: A college website has been developed using HTML5 and
+CSS3, but some elements are incorrectly aligned, links are not
+working, and the webpage contains HTML and CSS errors.
+Identify and correct the errors using Browser Developer Tools and
+validate the corrected HTML and CSS code.
